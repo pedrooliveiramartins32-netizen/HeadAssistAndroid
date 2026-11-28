@@ -1,0 +1,50 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#101114">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="HEAD ASSIST" android:textColor="#FFFFFF" android:textSize="25sp"
+            android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Rastreamento experimental por captura de tela"
+            android:textColor="#BDBDBD" android:paddingTop="4dp" android:paddingBottom="18dp"/>
+        <Button android:id="@+id/permissionButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="1. Conceder captura de tela"/>
+        <Button android:id="@+id/overlayButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="2. Permitir sobreposição"/>
+        <Button android:id="@+id/accessibilityButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="3. Ativar serviço de gestos"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Perfil de arma" android:textColor="#FFFFFF" android:paddingTop="18dp"/>
+        <Spinner android:id="@+id/profileSpinner" android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+        <TextView android:id="@+id/fovLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="FOV: 35%"
+            android:textColor="#FFFFFF" android:paddingTop="12dp"/>
+        <SeekBar android:id="@+id/fovSeek" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:progress="35"/>
+        <TextView android:id="@+id/intensityLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Intensidade: 50%"
+            android:textColor="#FFFFFF" android:paddingTop="12dp"/>
+        <SeekBar android:id="@+id/intensitySeek" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:progress="50"/>
+        <TextView android:id="@+id/speedLabel" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Velocidade: 45%"
+            android:textColor="#FFFFFF" android:paddingTop="12dp"/>
+        <SeekBar android:id="@+id/speedSeek" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:max="100" android:progress="45"/>
+        <Button android:id="@+id/startButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="INICIAR RASTREAMENTO"
+            android:layout_marginTop="20dp"/>
+        <Button android:id="@+id/stopButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="PARAR"
+            android:layout_marginTop="8dp"/>
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Status: parado"
+            android:textColor="#FFCC80" android:paddingTop="16dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Limite técnico: o detector ML Kit identifica pessoas, não pontos anatômicos. O ponto de mira é estimado na região superior da caixa da pessoa; não há garantia de headshot."
+            android:textColor="#9E9E9E" android:textSize="12sp" android:paddingTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

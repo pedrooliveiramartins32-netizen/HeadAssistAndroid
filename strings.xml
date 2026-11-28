@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Head Assist</string>
+    <string name="accessibility_description">Envia gestos de toque configurados pelo usuário.</string>
+</resources>
